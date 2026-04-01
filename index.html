@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Explorer — Discover India's Best</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =================== NAVBAR =================== -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Travel<span>Explorer</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- =================== HERO =================== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-particles"></div>
+    <div class="hero-content">
+      <span class="hero-tag">✦ Your Journey Starts Here</span>
+      <h1>Explore <em>India's</em><br>Most Beautiful Places</h1>
+      <p>From ancient forts to golden beaches — discover hand-picked destinations that will take your breath away.</p>
+      <div class="hero-btns">
+        <a href="destinations.html" class="btn btn-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0zm3.5 7.5H5.707l2.147-2.146a.5.5 0 1 0-.708-.708l-3 3a.5.5 0 0 0 0 .708l3 3a.5.5 0 0 0 .708-.708L5.707 8.5H11.5a.5.5 0 0 0 0-1z"/></svg>
+          Explore Destinations
+        </a>
+        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="scroll-cue">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+      Scroll
+    </div>
+  </section>
+
+  <!-- =================== STATS =================== -->
+  <div class="stats-strip container">
+    <div class="stat"><div class="stat-num">4+</div><div class="stat-label">Cities Covered</div></div>
+    <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Tourist Spots</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Free to Explore</div></div>
+    <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Memories to Make</div></div>
+  </div>
+
+  <!-- =================== FEATURED CITIES =================== -->
+  <section class="featured">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Featured Destinations</span>
+        <h2 class="section-title">Cities Worth Visiting</h2>
+        <p class="section-sub">Pick a city and start planning your next adventure.</p>
+      </div>
+      <div class="featured-grid">
+        <div class="city-card" onclick="location.href='city.html?city=mumbai'">
+          <div class="city-card-img-wrap">
+            <img class="city-card-img" src="https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?w=600&q=80" alt="Mumbai" loading="lazy" />
+          </div>
+          <div class="city-card-body">
+            <h3>Mumbai</h3>
+            <p>The city of dreams — where history and hustle meet the Arabian Sea.</p>
+            <a href="city.html?city=mumbai" class="btn btn-primary">View Spots</a>
+          </div>
+        </div>
+        <div class="city-card" onclick="location.href='city.html?city=goa'">
+          <div class="city-card-img-wrap">
+            <img class="city-card-img" src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&q=80" alt="Goa" loading="lazy" />
+          </div>
+          <div class="city-card-body">
+            <h3>Goa</h3>
+            <p>Golden beaches, vibrant nightlife, and Portuguese heritage await you.</p>
+            <a href="city.html?city=goa" class="btn btn-primary">View Spots</a>
+          </div>
+        </div>
+        <div class="city-card" onclick="location.href='city.html?city=delhi'">
+          <div class="city-card-img-wrap">
+            <img class="city-card-img" src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80" alt="Delhi" loading="lazy" />
+          </div>
+          <div class="city-card-body">
+            <h3>Delhi</h3>
+            <p>India's capital — a living museum of Mughal grandeur and modern energy.</p>
+            <a href="city.html?city=delhi" class="btn btn-primary">View Spots</a>
+          </div>
+        </div>
+        <div class="city-card" onclick="location.href='city.html?city=jaipur'">
+          <div class="city-card-img-wrap">
+            <img class="city-card-img" src="https://images.unsplash.com/photo-1477587458883-47145ed6979c?w=600&q=80" alt="Jaipur" loading="lazy" />
+          </div>
+          <div class="city-card-body">
+            <h3>Jaipur</h3>
+            <p>The Pink City — majestic palaces, desert forts, and rich Rajasthani culture.</p>
+            <a href="city.html?city=jaipur" class="btn btn-primary">View Spots</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== FOOTER =================== -->
+  <footer>
+    <div class="footer-logo">TravelExplorer</div>
+    <p>&copy; 2025 Travel Explorer. Made with ♥ for explorers everywhere.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

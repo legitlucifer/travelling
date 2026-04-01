@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>City Details — Travel Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Travel<span>Explorer</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html" class="active">Destinations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- CITY HERO (dynamically filled) -->
+  <div class="city-hero" id="cityHero">
+    <div class="city-hero-content">
+      <h1 id="cityName">Loading…</h1>
+      <p id="cityTagline"></p>
+    </div>
+  </div>
+
+  <!-- BACK LINK -->
+  <div style="max-width:1200px;margin:0 auto;padding:1.5rem 1.5rem 0;">
+    <a href="destinations.html" class="btn btn-outline" style="display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1.25rem;font-size:.88rem;">
+      ← Back to Destinations
+    </a>
+  </div>
+
+  <!-- SPOTS GRID -->
+  <section class="spots-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Top Tourist Spots</span>
+        <h2 class="section-title" id="spotsTitle">Best Places to Visit</h2>
+      </div>
+      <div class="spots-grid" id="spotsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">TravelExplorer</div>
+    <p>&copy; 2025 Travel Explorer. Made with ♥ for explorers everywhere.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

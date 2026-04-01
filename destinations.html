@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations — Travel Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Travel<span>Explorer</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html" class="active">Destinations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="dest-hero">
+    <div class="dest-hero-content container">
+      <span class="section-label">All Destinations</span>
+      <h1>Find Your Next<br><em style="font-style:italic;color:var(--clr-accent)">Adventure</em></h1>
+    </div>
+  </div>
+
+  <!-- SEARCH BAR -->
+  <div class="search-wrap">
+    <div class="search-inner">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchInput" placeholder="Search a city… (e.g. Goa, Mumbai)" />
+    </div>
+  </div>
+
+  <!-- DESTINATIONS GRID -->
+  <section class="destinations-section">
+    <div class="container">
+      <div id="no-results">No destinations found for your search. Try a different city name!</div>
+      <div class="destinations-grid" id="destinationsGrid">
+
+        <!-- Mumbai -->
+        <div class="dest-card" data-city="mumbai">
+          <div class="dest-card-img-wrap">
+            <span class="dest-card-badge">Maharashtra</span>
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?w=700&q=80" alt="Mumbai" loading="lazy" />
+          </div>
+          <div class="dest-card-body">
+            <h3>Mumbai</h3>
+            <div class="dest-card-meta">
+              <span>🌡 25–35°C</span>
+              <span>🗺 West India</span>
+              <span>⭐ 4.8</span>
+            </div>
+            <p>India's financial capital pulses with colonial architecture, Bollywood glamour, and the iconic Gateway of India overlooking the Arabian Sea.</p>
+            <a href="city.html?city=mumbai" class="btn btn-primary">View Best Spots →</a>
+          </div>
+        </div>
+
+        <!-- Goa -->
+        <div class="dest-card" data-city="goa">
+          <div class="dest-card-img-wrap">
+            <span class="dest-card-badge">Goa</span>
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=700&q=80" alt="Goa" loading="lazy" />
+          </div>
+          <div class="dest-card-body">
+            <h3>Goa</h3>
+            <div class="dest-card-meta">
+              <span>🌡 24–33°C</span>
+              <span>🗺 West Coast</span>
+              <span>⭐ 4.9</span>
+            </div>
+            <p>Sun-kissed beaches, Portuguese churches, spice plantations and a laid-back vibe make Goa the ultimate coastal getaway for every traveller.</p>
+            <a href="city.html?city=goa" class="btn btn-primary">View Best Spots →</a>
+          </div>
+        </div>
+
+        <!-- Delhi -->
+        <div class="dest-card" data-city="delhi">
+          <div class="dest-card-img-wrap">
+            <span class="dest-card-badge">NCR</span>
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=700&q=80" alt="Delhi" loading="lazy" />
+          </div>
+          <div class="dest-card-body">
+            <h3>Delhi</h3>
+            <div class="dest-card-meta">
+              <span>🌡 15–40°C</span>
+              <span>🗺 North India</span>
+              <span>⭐ 4.7</span>
+            </div>
+            <p>The beating heart of India holds centuries of history — from Mughal-era Red Fort to Qutub Minar — all wrapped in a vibrant street food culture.</p>
+            <a href="city.html?city=delhi" class="btn btn-primary">View Best Spots →</a>
+          </div>
+        </div>
+
+        <!-- Jaipur -->
+        <div class="dest-card" data-city="jaipur">
+          <div class="dest-card-img-wrap">
+            <span class="dest-card-badge">Rajasthan</span>
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1477587458883-47145ed6979c?w=700&q=80" alt="Jaipur" loading="lazy" />
+          </div>
+          <div class="dest-card-body">
+            <h3>Jaipur</h3>
+            <div class="dest-card-meta">
+              <span>🌡 10–42°C</span>
+              <span>🗺 Rajasthan</span>
+              <span>⭐ 4.8</span>
+            </div>
+            <p>The Pink City dazzles with grand palaces, hawa mahal's latticed windows, and the majestic Amber Fort — a Rajput legacy frozen in sandstone.</p>
+            <a href="city.html?city=jaipur" class="btn btn-primary">View Best Spots →</a>
+          </div>
+        </div>
+
+      </div><!-- /grid -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">TravelExplorer</div>
+    <p>&copy; 2025 Travel Explorer. Made with ♥ for explorers everywhere.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
